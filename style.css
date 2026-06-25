@@ -1,0 +1,115 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #29292E;
+    padding: 80px 0;
+}
+
+#page{
+    margin: auto;
+    width: 1280px;
+    padding: 88px 80px;
+    background-color: #fff;
+    font-family: "Open Sans", sans-serif;
+}
+
+h5{
+    color: #E1624F;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.titulos h1{
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.primeira-sessao img{
+    margin-bottom: 24px;
+}
+
+.primeira-sessao p{
+    text-align: center;
+}
+
+hr{
+    margin: 40px 0;
+}
+
+.segunda-sessao{
+    margin-top: 20px;
+}
+
+h2{
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.texto{
+    margin-bottom: 64px;
+}
+
+.segunda-sessao p{
+    text-align: left;
+    font-size: 16px;
+}
+
+.segunda-sessao img{
+    margin-bottom: 20px;
+}
+
+h3{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.bom-para{
+    font-weight: bold;
+    font-size: 16px;
+}
+
+ul{
+    padding-left: 24px;
+    margin-bottom: 48px;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.blue{
+    color: #0C51A7;
+}
+
+.red{
+    color: #E5245E;
+}
+
+.purple{
+    color: #591B98;
+}
+
+.orange{
+    color: #E95E10;
+}
+
+.terceira-sessao p{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+footer{
+    margin-top: 60px;
+    text-align: center;
+}
+
+footer img{
+    vertical-align: middle;
+}
